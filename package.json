@@ -1,8 +1,12 @@
 {
   "name": "thelounge-plugin-nickreclaim",
   "version": "0.4.2",
-  "private": true,
   "description": "Keep the preferred IRC nickname through reconnects in The Lounge.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cyruz-git/thelounge-plugin-nickreclaim.git"
+  },
+  "keywords": ["thelounge", "thelounge-plugin", "irc", "nickserv"],
   "main": "index.js",
   "files": ["index.js", "commands.js", "config.js", "reclaim.js"],
   "engines": {"node": ">=22"},

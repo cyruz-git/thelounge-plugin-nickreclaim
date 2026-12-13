@@ -16,14 +16,20 @@ A stale session and another user holding the nickname both look like an ordinary
 
 ## Installation
 
-Keep the source directory in a location readable by The Lounge. For the LinuxServer.io container, put a copy at `/config/local-packages/thelounge-plugin-nickreclaim` on its persistent volume. Run these commands on the Docker host.
-
-On a native installation, run `thelounge install file:/absolute/path/to/thelounge-plugin-nickreclaim` as the account that runs The Lounge, then restart The Lounge.
+Install from the npm registry as the account that runs The Lounge, then restart The Lounge.
 
 ```sh
-docker exec thelounge s6-setuidgid abc thelounge install file:/config/local-packages/thelounge-plugin-nickreclaim
+thelounge install thelounge-plugin-nickreclaim
+```
+
+For the LinuxServer.io container, run these commands on the Docker host.
+
+```sh
+docker exec thelounge s6-setuidgid abc thelounge install thelounge-plugin-nickreclaim
 docker restart thelounge
 ```
+
+To install from a local checkout, use `thelounge install file:/absolute/path/to/thelounge-plugin-nickreclaim`. In a container, keep that checkout in a mounted directory that The Lounge can read.
 
 Restarting activates the plugin for existing networks. The log shows `Package thelounge-plugin-nickreclaim v0.4.2 loaded`. The plugin uses internal The Lounge APIs and declares support for the tested release.
 
