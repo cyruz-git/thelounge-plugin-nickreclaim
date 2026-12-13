@@ -1,0 +1,14 @@
+{
+  "name": "thelounge-plugin-nickreclaim",
+  "version": "0.4.2",
+  "private": true,
+  "description": "Keep the preferred IRC nickname through reconnects in The Lounge.",
+  "main": "index.js",
+  "files": ["index.js", "commands.js", "config.js", "reclaim.js"],
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test"},
+  "thelounge": {
+    "name": "Nick Reclaim",
+    "supports": "4.5.2"
+  }
+}
