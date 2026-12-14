@@ -31,7 +31,7 @@ docker restart thelounge
 
 To install from a local checkout, use `thelounge install file:/absolute/path/to/thelounge-plugin-nickreclaim`. In a container, keep that checkout in a mounted directory that The Lounge can read.
 
-Restarting activates the plugin for existing networks. The log shows `Package thelounge-plugin-nickreclaim v0.4.2 loaded`. The plugin uses internal The Lounge APIs and declares support for the tested release.
+Restarting activates the plugin for existing networks. The log shows `Package thelounge-plugin-nickreclaim v0.4.3 loaded`. The plugin uses internal The Lounge APIs and declares support for the tested release.
 
 If The Lounge saved a temporary nickname before the plugin was installed, disconnect that network, set the original nickname with `/nick`, then reconnect.
 
