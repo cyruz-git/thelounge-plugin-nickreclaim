@@ -149,3 +149,11 @@ An assisted recovery can rename or disconnect another session holding the regist
 Run `node --test` for the deterministic IRC simulations. They use a simulated clock to exercise long retry windows and replay collisions, throttles, service timeouts, forged or irrelevant replies, manual changes, and reconnects.
 
 Set `THELOUNGE_TEST_ROOT` to an installed copy of The Lounge 4.5.2 containing `index.js` and `dist/`, then run `node --test` to include the integration test. It installs the plugin through The Lounge's CLI into a temporary profile and uses a simulated IRC server listening on loopback.
+
+## License
+
+This project is released under the [WTFPL, version 2](LICENSE).
+
+## AI assistance
+
+This plugin was developed with assistance from OpenAI Codex. AI was used to write code, tests, and documentation. The maintainer defined the requirements and tested the plugin on a live IRC network.

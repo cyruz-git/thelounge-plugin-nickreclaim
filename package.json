@@ -1,6 +1,7 @@
 {
   "name": "thelounge-plugin-nickreclaim",
   "version": "0.4.2",
+  "license": "WTFPL",
   "description": "Keep the preferred IRC nickname through reconnects in The Lounge.",
   "repository": {
     "type": "git",
